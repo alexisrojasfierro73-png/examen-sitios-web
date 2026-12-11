@@ -50,7 +50,7 @@ Para respaldar el sitio completo y moverlo entre entorno local y producción (`h
 Utilicé **Gemini** como apoyo para estructurar la documentación técnica en Markdown, redactar textos y políticas ajustadas a las funciones reales del sitio, y guiar ajustes de configuración y bloques en WordPress, revisando, corrigiendo y adaptando manualmente cada propuesta según el comportamiento real del sitio.
 
 
-==================== ARCHIVO 2: proyecto/decisiones.md ====================
+ARCHIVO 2: proyecto/decisiones.md
 # Decisiones - Lienzo Vivo
 
 ## ⭐ Mi tema (destacado)
@@ -96,7 +96,7 @@ Utilicé **Gemini** como apoyo para estructurar la documentación técnica en Ma
 | **3. Fallo en el envío de correos del formulario de contacto** | Configurar autenticación SMTP o mostrar de forma destacada el correo electrónico directo y redes sociales de Lienzo Vivo en la página Contactame. | Si los mensajes enviados desde Forminator no llegan a la bandeja de entrada. |
 
 
-==================== ARCHIVO 3: proyecto/prompts/00-contexto.md ====================
+ARCHIVO 3: proyecto/prompts/00-contexto.md
 # Contexto del proyecto — Lienzo Vivo
 
 ## Emprendimiento
@@ -112,8 +112,7 @@ Lienzo Vivo es un emprendimiento familiar dedicado a la pintura artística hecha
   * No usar "Lorem ipsum" ni inventar testimonios, precios o funciones que el sitio no tiene.
   * Priorizar lectura clara en celular, buen contraste, imágenes optimizadas y tiempos de carga rápidos para mantener Lighthouse en verde.
 
-
-==================== ARCHIVO 4: proyecto/prompts/01-home.md ====================
+ARCHIVO 4: proyecto/prompts/01-home.md
 # Prompts — Construcción y ajustes del Home
 
 ## Prompt 1: Estructura del Home según prototipo de Stitch
@@ -126,8 +125,7 @@ Propuso dividir la portada en bloques nativos de Twenty Twenty-Five (Columnas, G
 * En la primera versión del Hero dejé el botón "Cotizar ahora" solo al final de la página y aparecía el título "Inicio" arriba; luego corregí eso agregando el llamado a la acción directamente en el Hero para cumplir la prueba de los 5 segundos y la vista móvil sin scroll.
 * Ajusté los textos generados para que reflejaran exactamente la historia familiar de Lienzo Vivo (mi madre como pintora y los encargos personalizados), eliminando frases genéricas.
 
-
-==================== ARCHIVO 5: proyecto/prompts/02-imagenes.md ====================
+ARCHIVO 5: proyecto/prompts/02-imagenes.md
 # Prompts — Optimización de imágenes y accesibilidad
 
 ## Prompt: Optimización y textos alternativos
@@ -140,8 +138,7 @@ Recomendó exportar las fotografías de los cuadros en formato WebP (o JPEG comp
 * Descarté instalar un plugin adicional de compresión automática de imágenes para no sobrecargar el hosting gratuito InfinityFree; en su lugar, optimicé las imágenes antes de subirlas y mantuve el caché estático configurado.
 * Redacté manualmente textos alternativos específicos para cada pintura (describiendo el motivo, técnica y formato) en lugar de usar descripciones genéricas como "imagen cuadro".
 
-
-==================== ARCHIVO 6: proyecto/prompts/03-politicas.md ====================
+ARCHIVO 6: proyecto/prompts/03-politicas.md
 # Prompts — Políticas de Privacidad y de Cookies
 
 ## Prompt: Redacción de páginas legales reales para Lienzo Vivo
@@ -153,8 +150,7 @@ Entregó dos textos separados listos para publicar como páginas en WordPress de
 ### Qué corregí o rechacé, y por qué
 * Al publicar ambas páginas, WordPress las insertó automáticamente en la barra de navegación superior; edité el bloque Navigation de la cabecera para retirarlas de arriba y dejarlas únicamente en el menú del pie de página, eliminando además los enlaces de ejemplo que traía por defecto el tema Twenty Twenty-Five (FAQs, Tienda, Patrones, Temas) y los bloques vacíos sobrantes.
 
-
-==================== ARCHIVO 7: proyecto/examen.md ====================
+ARCHIVO 7: proyecto/examen.md
 # Examen Final — Construyo el home de mi sitio (Lienzo Vivo)
 
 * **Estudiante:** Johana Rojas (Sección 01-D)
