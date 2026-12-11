@@ -18,7 +18,7 @@
 
 Para respaldar el sitio completo y moverlo entre entorno local y producción (`https://lienzovivo.infinityfree.me`) se utiliza el plugin **All-in-One WP Migration and Backup**:
 
-* **Archivo de copia de seguridad (`.wpress`):** [Descargar respaldo de Lienzo Vivo en Google Drive](https://drive.google.com/file/d/1SDPU9tjMiheyV1PvIOmNkWGqKwqufzrW/view?usp=sharing)
+* **Archivo de copia de seguridad (`.wpress`):** (https://drive.google.com/file/d/1SDPU9tjMiheyV1PvIOmNkWGqKwqufzrW/view?usp=drive_link)
 * **Qué incluye:** Base de datos completa, páginas, entradas del blog, menús, tema **Twenty Twenty-Five**, plugins instalados y biblioteca de medios.
 
 ### Pasos para restaurar en otro servidor
