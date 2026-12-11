@@ -1,4 +1,3 @@
-==================== ARCHIVO 1: README.md ====================
 # Lienzo Vivo · Sitio WordPress
 
 * **Sitio en producción:** https://lienzovivo.infinityfree.me
