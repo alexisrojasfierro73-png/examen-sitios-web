@@ -1,303 +1,243 @@
-# Examen · Construyo el home de mi sitio (40% del promedio) · Mié 16 de diciembre
+# Lienzo Vivo · Sitio WordPress
 
-**Entrega:** la **URL de tu sitio en producción** y el **enlace a tu repo de GitHub**, por AVA.
-**Fecha:** miércoles 16 de diciembre de 2026 (semana 19), hasta el término de la clase.
-**Peso:** 40% del promedio de la asignatura. Individual.
-**Sin informe y sin video:** tu sitio publicado y tu repo son la evidencia.
+* **Sitio en producción:** https://lienzovivo.infinityfree.me
+* **Prototipo en Stitch:** https://stitch.google.com/projects/4272232486545442662
+* **Autora:** Johana Rojas · Sección 01-D
+* **Entrega de examen:** 16 de diciembre de 2026
 
-## Requisito obligatorio
+## Contexto del proyecto
 
-Tu sitio tiene que estar **en producción** y tu repo tiene que ser **público**. Sin eso el examen no se logra, porque no hay nada que revisar.
+**Lienzo Vivo** es un emprendimiento familiar dedicado a la pintura artística hecha a mano en óleo y acrílico, especializado en cuadros por encargo personalizado (mascotas, paisajes y retratos) y venta de obras originales. El sitio presenta la propuesta del taller, la historia de la artista, entradas del blog, galería visual de obras, formulario de contacto y cotización, y las páginas legales de privacidad y cookies enlazadas en el pie de página.
 
-## Qué tienes que lograr
+## Camino y tema seleccionado
 
-Tu **home** se parece al **prototipo de Stitch** que hiciste en el Parcial 02, se lee bien, es accesible y sale en verde en Lighthouse. Además dejas en tu repo la evidencia de **cómo usaste la IA** para construirlo.
+* **Camino:** Camino 1 (tema de WordPress descargado).
+* **Tema activo:** [Twenty Twenty-Five](https://es.wordpress.org/themes/twentytwentyfive/) — tema oficial gratuito de WordPress basado en edición completa del sitio por bloques (Full Site Editing), licencia GPLv2 o posterior, compatible con WordPress 6.4+ y PHP 7.2.24+ (recomendado PHP 8.0+).
 
-No necesitas un gran diseño. Necesitas un home que **venda lo que ofreces** y que **no cueste leer**.
+## Respaldo y migración del sitio
 
-## Cómo se llega a la nota
+Para respaldar el sitio completo y moverlo entre entorno local y producción (`https://lienzovivo.infinityfree.me`) se utiliza el plugin **All-in-One WP Migration and Backup**:
 
-| Indicador | Puntos |
-|---|---|
-| 1. Tema seleccionado, destacado y justificado en `decisiones.md` | 10 |
-| 2. Home según tu prototipo de Stitch | 15 |
-| 3. Colores y tipografía (tema propio) **o** el tema funciona para lo que necesitas (tema descargado) | 10 |
-| 4. Lighthouse en verde | 8 |
-| 5. Optimización de imágenes | 10 |
-| 6. Respaldo y pantallazos en Local y producción | 8 |
-| 7. Páginas legales: privacidad y cookies | 6 |
-| 8. Prompts en `.md` | 15 |
-| 9. Reflexión sobre el proyecto | 10 |
-| **Base** | **92** |
-| 10. **Extra para el 7,0:** galería, catálogo u otra decisión importante | 8 |
-| **Total** | **100** |
+* **Archivo de copia de seguridad (`.wpress`):** [Descargar respaldo de Lienzo Vivo en Google Drive](https://drive.google.com/file/d/1SDPU9tjMiheyV1PvIOmNkWGqKwqufzrW/view?usp=sharing)
+* **Qué incluye:** Base de datos completa, páginas, entradas del blog, menús, tema **Twenty Twenty-Five**, plugins instalados y biblioteca de medios.
 
-Cumpliendo toda la **base** llegas a un **6,4 aproximado**. El **7,0** se logra sumando el extra (indicador 10).
+### Pasos para restaurar en otro servidor
+1. Instalar WordPress limpio con PHP 7.4+ (recomendado 8.0+) y base de datos MySQL/MariaDB.
+2. Instalar y activar el plugin **All-in-One WP Migration and Backup** junto con el tema oficial **Twenty Twenty-Five**.
+3. Ir a *All-in-One WP Migration > Importar* y cargar el archivo `.wpress` enlazado arriba.
+4. Entrar a *Ajustes > Enlaces permanentes* y guardar los cambios dos veces para regenerar las rutas internas.
 
-## Elige tu camino
+## Plugins activos
 
-Decide **al empezar** y anótalo, destacado, en tu `proyecto/decisiones.md`.
+| Plugin | Uso en el sitio | Tipo |
+| :--- | :--- | :--- |
+| Yoast SEO | SEO básico, títulos, meta descripciones y mapas del sitio XML | Gratis |
+| Forminator | Formulario de contacto y cotizaciones en la sección *Contactame* | Gratis |
+| All-in-One WP Migration and Backup | Respaldo y migración del sitio completo (`.wpress`) | Gratis |
+| Loginizer | Protección contra intentos de inicio de sesión por fuerza bruta | Gratis |
+| W3 Total Cache | Caché y optimización de tiempos de carga | Gratis |
 
-| | Camino 1: tema de WordPress | Camino 2: tema propio |
-|---|---|---|
-| Qué haces | Usas un tema ya hecho y construyes el home dentro de él | Construyes tu propio tema con IA, partiendo de `tema-base/` |
-| Indicador 2 (home) | Respetas los **contenidos** de tu prototipo (si el inicio es un hero con foto, tu home tiene un hero con foto) | Tu home se parece al prototipo, también en su diseño |
-| Indicador 3 | Compruebas que el tema funciona para lo que necesitas | Eliges colores y tipografías con criterio |
+## Estructura del proyecto en el repositorio
 
-### Temas recomendados para el camino 1
+* `proyecto/decisiones.md`: decisión destacada del tema, camino elegido, justificación, planificación y mejora extra del proyecto.
+* `proyecto/examen.md`: comparativa con el prototipo de Stitch, pantallazos en Local y producción, medición de Lighthouse en móvil y reflexión final.
+* `proyecto/prompts/`: registro del contexto, prompts por etapas, respuestas de la IA y correcciones realizadas durante la construcción (`00-contexto.md`, `01-home.md`, `02-imagenes.md`, `03-politicas.md`).
+* `proyecto/lighthouse.md`: análisis de rendimiento con Lighthouse sobre la URL de producción.
+* `proyecto/plan-de-continuidad.md`: proyección de mejoras para la Etapa 2 del sitio.
 
-Todos son gratuitos. Usa **solo la versión gratuita**: varios ofrecen una versión Pro o plantillas de pago, y no se necesitan.
+## Uso de IA
 
-| Para qué lo usas | Temas |
-|---|---|
-| **Catálogo con WooCommerce** | Storefront (tema oficial de WooCommerce), Astra, Botiga, Blocksy, Neve, OceanWP |
-| **Galería de imágenes o portafolio** | Twenty Twenty-Four, el Twenty más reciente que venga con tu WordPress, Twenty Twenty-One, Astra, Zakra, Hestia, Spacious, Enigma, Modern, Inspiro (fotografía) |
-| **Servicios u otro negocio** | Sydney, Neve, Kadence, Zakra, Spacious |
+Utilicé **Gemini** como apoyo para estructurar la documentación técnica en Markdown, redactar textos y políticas ajustadas a las funciones reales del sitio, y guiar ajustes de configuración y bloques en WordPress, revisando, corrigiendo y adaptando manualmente cada propuesta según el comportamiento real del sitio.
+```[cite: 1, 2, 3, 4, 5, 6]
 
-- Si tu sitio tiene catálogo, elige de la fila de **WooCommerce**.
-- Otro tema solo con aprobación de la docente **antes de empezar**: gratuito, del repositorio oficial de WordPress, con actualizaciones recientes y sin depender de plantillas o extensiones de pago.
-- Nada de constructores visuales como Elementor ni temas de pago.
-- No se evalúa lo bonito del tema, sino los **contenidos** de tu home.
+---
 
-## Paso a paso
+### 2. Archivo: `proyecto/decisiones.md`
 
-1. **Elige tu camino y tu tema.** Destácalo al inicio de `proyecto/decisiones.md` (ver el indicador 1).
-2. **Toma tu prototipo de Stitch** y haz una lista de las secciones y contenidos que tiene.
-3. **Construye el home** con ayuda de la IA y guarda tus prompts en `proyecto/prompts/` mientras trabajas, no al final.
-4. **Optimiza las imágenes** antes de subirlas.
-5. **Publica tus políticas** de privacidad y de cookies, enlazadas en el pie.
-6. **Prueba en Local**, haz tu copia de seguridad y **publica en producción**.
-7. **Mide con Lighthouse** sobre la URL de producción y mejora lo que falte.
-8. **Completa `proyecto/examen.md`** con los pantallazos y tu reflexión.
-9. **Haz commits** con mensajes claros durante todo el proceso, no uno solo al final.
+```markdown
+# Decisiones - Lienzo Vivo
 
-> Sugerencia de ruta: en la clase del **1 y 2 de diciembre** decides tu camino y tu extra; durante la semana del **8 y 9** construyes; en la del **15 y 16** pruebas, mides y entregas.
+## ⭐ Mi tema (destacado)
 
-## Qué se revisa en cada indicador
+* **Camino elegido:** Camino 1 — Tema de WordPress descargado.
+* **Tema seleccionado:** Twenty Twenty-Five
+* **Origen y enlace:** Repositorio oficial de WordPress ([Twenty Twenty-Five en WordPress.org](https://wordpress.org/themes/twentytwentyfive/)).
+* **Licencia y costo:** Gratis (tema oficial de WordPress, licencia GPLv2 o posterior).
+* **Versión y compatibilidad:** Versión oficial vigente en WordPress 6.9 / probado hasta la última versión de WordPress (compatible desde WordPress 6.4+ y PHP 7.2.24+, recomendado PHP 8.0+).
+* **Soporte funcional:** Compatible con edición completa del sitio por bloques (Full Site Editing), galería de imágenes nativa ampliable, diseño adaptable a celulares y formularios mediante Forminator, sin depender de constructores visuales ni plugins de pago.
+* **Justificación:** Elegí **Twenty Twenty-Five** porque es un tema oficial, liviano y estable en el hosting gratuito InfinityFree, lo que permite mantener altos puntajes en Lighthouse. Su editor por bloques me facilita replicar la estructura y contenidos de mi prototipo de Stitch (hero con imagen propia, presentación del taller, servicios y llamado a la acción), manteniendo una lectura cómoda, buen contraste y una galería clara para mostrar las pinturas de **Lienzo Vivo**.
+* **Coherencia con producción:** Confirmado como tema activo en `https://lienzovivo.infinityfree.me` (sin cambios respecto a la Sumativa 2, consolidando su configuración para el examen final).
 
-### 1. Tema seleccionado, destacado y justificado en `decisiones.md` (10 pts)
+## ⭐ Extra para el 7,0 — Galería de obras de Lienzo Vivo
 
-Es una de las decisiones más importantes de tu proyecto, y vale para tema descargado o propio. Usa el bloque "⭐ Mi tema (destacado)" de la plantilla de `decisiones.md`.
+* **Decisión:** Incorporación de una galería visual de pinturas en óleo y acrílico con vista ampliada al hacer clic y textos alternativos descriptivos.
+* **Por qué es importante para el emprendimiento:** Al tratarse de un emprendimiento de arte hecho a mano y cuadros por encargo personalizado, los clientes necesitan apreciar el estilo, los trazos y el acabado real de las obras antes de solicitar una cotización. La galería funciona como portafolio visual en escritorio y celular sin afectar la velocidad de carga.
 
-| Qué se revisa | Puntos |
-|---|---|
-| El tema está **destacado al inicio** de `decisiones.md`, con su nombre y el camino | 2 |
-| Datos completos: de dónde lo obtuviste (enlace), versión y "probado hasta", gratis, y que soporta lo que tu sitio necesita (WooCommerce si hay catálogo, galería) | 3 |
-| Justificación: por qué lo elegiste y qué lo hace adecuado para tu sitio y tu prototipo (3 a 5 líneas) | 3 |
-| Coherencia: el tema declarado es el que está activo en producción y, si es propio, el que está en tu repo (carpeta o `.zip`) | 2 |
+---
 
-Si cambiaste de tema después de la Sumativa 2, actualiza el bloque con la **fecha y la razón**.
+## 1. Plugins 
 
-### 2. Home según tu prototipo de Stitch (15 pts)
+| Plugin | Funcionalidad que resuelve | Tipo (Gratis / De pago) y qué incluye la versión gratis | Versión de WordPress compatible ("Probado hasta") | ¿Funciona con tema propio (custom)? | Enlace a la ficha en WordPress.org |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Yoast SEO** *(Obligatorio)* | Optimización para motores de búsqueda (SEO), análisis de contenido y mapas de sitio XML. | **Gratis:** Análisis básico de SEO, optimización de palabras clave y metadatos sociales. | 6.4 o superior | Sí | [Yoast SEO en WordPress.org](https://wordpress.org/plugins/wordpress-seo/) |
+| **Forminator** *(Obligatorio)* | Creación de formularios avanzados, encuestas y formularios de contacto para cotizaciones de cuadros. | **Gratis:** Formularios de contacto ilimitados con campos de arrastrar y soltar, subida de archivos e integraciones básicas con pagos. | 6.4 o superior | Sí | [Forminator en WordPress.org](https://wordpress.org/plugins/forminator/) |
+| **All-in-One WP Migration and Backup** | Exportación e importación de la base de datos, archivos multimedia y temas completos para copias de seguridad. | **Gratis:** Respaldo y exportación completa del sitio de cualquier tamaño con un solo clic. | 6.4 o superior | Sí | [All-in-One WP Migration en WordPress.org](https://wordpress.org/plugins/all-in-one-wp-migration/) |
+| **Loginizer** | Protección contra ataques de fuerza bruta limitando los intentos fallidos de inicio de sesión por IP. | **Gratis:** Bloqueo automático de IP tras rebasar los intentos permitidos y gestión de listas blancas/negras. | 6.4 o superior | Sí | [Loginizer en WordPress.org](https://wordpress.org/plugins/loginizer/) |
+| **W3 Total Cache** | Optimización del rendimiento web, almacenamiento en caché de páginas y reducción de tiempos de carga. | **Gratis:** Caché de página, de objetos, de navegador y optimización básica de rendimiento web. | 6.4 o superior | Sí | [W3 Total Cache en WordPress.org](https://wordpress.org/plugins/w3-total-cache/) |
 
-| Qué se revisa | Camino 2 | Camino 1 |
-|---|---|---|
-| Están las secciones y contenidos del prototipo, en el mismo orden (hero, beneficios, productos o servicios, llamado a la acción, pie), con textos e imágenes reales | 6 | 7 |
-| **Hero claro:** la propuesta de valor, una imagen propia y un botón de acción se ven sin hacer scroll en el celular | 4 | 3 |
-| **Prueba de los 5 segundos:** alguien mira tu home 5 segundos y puede decir qué ofreces | 3 | 3 |
-| Menú, enlaces y botones funcionan y se ve bien en celular | 2 | 2 |
+---
 
-Pídele a un compañero que haga la prueba de los 5 segundos antes de entregar. Sin texto de relleno ni "Lorem ipsum".
+## 2. Páginas del sitio
 
-### 3. Colores y tipografía, o el tema funciona (10 pts)
+1. **Inicio** *(Obligatoria)*: Presenta la propuesta de valor principal de "Lienzo Vivo" ("Arte hecho a mano que da vida a tus recuerdos"), muestra destacados de cuadros, servicios y un llamado a la acción directo para cotizar.
+2. **Contacto (Contactame)** *(Obligatoria)*: Permite a los clientes enviar solicitudes de encargos personalizados, medidas y consultas de forma directa mediante un formulario.
+3. **Nosotros / La Artista**: Cuenta la historia familiar del emprendimiento, la pasión por la pintura al óleo y la conexión emocional detrás de cada obra creada.
+4. **Blog**: Espacio para compartir el proceso creativo, reflexiones sobre el arte y el trasfondo de las pinturas de la artista.
+5. **Política de Privacidad y Política de Cookies** *(Obligatorias)*: Páginas legales publicadas y enlazadas en el pie de página del sitio.
 
-**Camino 2: tema propio**
+---
 
-| Qué se revisa | Puntos |
-|---|---|
-| **Paleta:** 3 a 4 colores con intención, coherentes con tu emprendimiento y tu prototipo | 2 |
-| **Contraste:** texto y fondo cumplen contraste AA (4,5 a 1 en texto normal) | 3 |
-| **Texto continuo:** los párrafos usan una tipografía pensada para leer, mínimo 16 px, interlineado cómodo y líneas no demasiado largas | 3 |
-| **Display solo en títulos:** una tipografía decorativa vale para títulos, nunca para párrafos; máximo 2 familias | 2 |
+## 3. Planificación y gestión de riesgos
 
-Lo importante es que **no cueste leer**. Revisa el contraste con alguna herramienta de contraste antes de entregar.
+### Plan B (Gestión de Riesgos)
 
-**Camino 1: tema de WordPress**
+| Riesgo identificado | Qué haremos en cada caso (Acción) | Cuándo se activa |
+| :--- | :--- | :--- |
+| **1. Fallo o lentitud en el hosting gratuito (InfinityFree)** | Realizar respaldos completos periódicos con All-in-One WP Migration and Backup y restaurar el paquete `.wpress` en un hosting alternativo o entorno local. | Si el sitio presenta errores de servidor (500/503) o tiempo de inactividad superior a 12 horas. |
+| **2. Conflicto o error de compatibilidad entre plugins** | Desactivar el plugin conflictivo desde el panel de WordPress (o renombrar su carpeta por FTP) y mantener activos únicamente los plugins esenciales. | Si al instalar o actualizar un plugin la página queda en blanco o se pierden los estilos visuales. |
+| **3. Fallo en el envío de correos del formulario de contacto** | Configurar autenticación SMTP o mostrar de forma destacada el correo electrónico directo y redes sociales de Lienzo Vivo en la página Contactame. | Si los mensajes enviados desde Forminator no llegan a la bandeja de entrada. |
+```[cite: 1, 3, 4, 5, 6, 11]
 
-No se evalúan tu paleta ni tu tipografía. Se evalúa que el tema **funcione** para tu sitio.
+---
 
-| Qué se revisa | Puntos |
-|---|---|
-| El tema hace lo que necesitas: si hay catálogo, WooCommerce funciona con él; si hay galería, se muestra bien | 4 |
-| El tema está configurado: página de inicio fija, menú, logo o título, y una paleta del tema con buen contraste | 4 |
-| El texto se lee bien (tamaño y contraste) | 2 |
+### 3. Carpeta `proyecto/prompts/` (4 archivos)
 
-### 4. Lighthouse en verde (8 pts)
+#### `proyecto/prompts/00-contexto.md`
+```markdown
+# Contexto del proyecto — Lienzo Vivo
 
-Mide la **URL de producción**, en **modo móvil**, con las cuatro categorías: Accesibilidad, SEO, Buenas prácticas y Rendimiento. En Chrome: clic derecho, **Inspeccionar**, pestaña **Lighthouse**.
+## Emprendimiento
+Lienzo Vivo es un emprendimiento familiar dedicado a la pintura artística hecha a mano en óleo y acrílico (retratos, paisajes, mascotas y cuadros por encargo personalizado).
 
-| Categoría | Puntos |
-|---|---|
-| Accesibilidad | 3 |
-| SEO | 2 |
-| Buenas prácticas | 2 |
-| Rendimiento | 1 |
+## Entorno y reglas del examen
+- **URL en producción:** https://lienzovivo.infinityfree.me
+- **Prototipo de referencia en Stitch:** https://stitch.google.com/projects/4272232486545442662
+- **Camino:** Camino 1 (tema oficial de WordPress: Twenty Twenty-Five).
+- **Plugins activos:** Yoast SEO, Forminator, All-in-One WP Migration and Backup, Loginizer y W3 Total Cache.
+- **Restricciones entregadas a la IA:**
+  - No instalar constructores visuales (como Elementor) ni plugins o temas de pago.
+  - No usar "Lorem ipsum" ni inventar testimonios, precios o funciones que el sitio no tiene.
+  - Priorizar lectura clara en celular, buen contraste, imágenes optimizadas y tiempos de carga rápidos para mantener Lighthouse en verde.
+```[cite: 3, 4, 5]
 
-| Tu resultado | Logras |
-|---|---|
-| 90 o más (verde) | 100% del puntaje |
-| 80 a 89 | 70% |
-| 50 a 79 | 40% |
-| Menos de 50 | 0% |
+#### `proyecto/prompts/01-home.md`
+```markdown
+# Prompts — Construcción y ajustes del Home
 
-- Rendimiento pesa menos porque el hosting gratuito es lento.
-- Si una categoría no llega a verde, **explica por qué** en `proyecto/examen.md`.
-- Guía de apoyo: `indicaciones/04-entrega-final/lighthouse-e-imagenes.md`.
+## Prompt 1: Estructura del Home según prototipo de Stitch
+> "Ayúdame a estructurar el home de mi sitio en WordPress usando el tema Twenty Twenty-Five para mi emprendimiento Lienzo Vivo (pinturas hechas a mano en óleo y acrílico), respetando el orden de secciones de mi prototipo en Stitch: sección principal (Hero) con propuesta de valor clara, foto de un cuadro real y botón de acción visible en celular sin hacer scroll; sección Sobre nosotros; sección Nuestros servicios (cuadros por encargo y obras originales); y un llamado final a cotizar enlazado a la página Contactame. Todo con textos reales y buena legibilidad."
 
-### 5. Optimización de imágenes (10 pts)
+### Qué respondió la IA
+Propuso dividir la portada en bloques nativos de Twenty Twenty-Five (Columnas, Grupo, Imagen, Encabezados, Párrafos y Botones), evitando plugins externos y recomendando ocultar el título automático de la página "Inicio" para que el Hero quede en la parte superior.
 
-| Qué se revisa | Puntos |
-|---|---|
-| Imágenes en formato liviano (WebP o similar) y de tamaño acorde a lo que se muestra | 5 |
-| Todas las imágenes con **texto alternativo** útil | 3 |
-| El home carga sin imágenes enormes ni borrosas | 2 |
+### Qué corregí o rechacé, y por qué
+- En la primera versión del Hero dejé el botón "Cotizar ahora" solo al final de la página y aparecía el título "Inicio" arriba; luego corregí eso agregando el llamado a la acción directamente en el Hero para cumplir la prueba de los 5 segundos y la vista móvil sin scroll.
+- Ajusté los textos generados para que reflejaran exactamente la historia familiar de Lienzo Vivo (mi madre como pintora y los encargos personalizados), eliminando frases genéricas.
+```[cite: 5, 8, 9]
 
-Puedes usar ChatGPT para convertir y reducir tus imágenes. Pídele, por ejemplo: "convierte estas imágenes a WebP, con un ancho máximo adecuado para web y el menor peso posible sin que se vean borrosas". Revisa el resultado antes de subirlo.
+#### `proyecto/prompts/02-imagenes.md`
+```markdown
+# Prompts — Optimización de imágenes y accesibilidad
 
-### 6. Respaldo y pantallazos en Local y producción (8 pts)
+## Prompt: Optimización y textos alternativos
+> "¿Qué formato, dimensiones máximas y peso debo usar para subir las fotografías de las pinturas de Lienzo Vivo a WordPress en InfinityFree sin que pierdan calidad ni bajen el puntaje de Lighthouse, y cómo redacto el texto alternativo (alt)?"
 
-| Qué se revisa | Puntos |
-|---|---|
-| Copia de seguridad hecha (BackWPup o equivalente), con el archivo guardado o enlazado en tu README | 4 |
-| Pantallazo de tu sitio corriendo en **Local** | 2 |
-| Pantallazo de tu sitio corriendo en **producción** | 2 |
+### Qué respondió la IA
+Recomendó exportar las fotografías de los cuadros en formato WebP (o JPEG comprimido liviano), con un ancho máximo acorde a su contenedor web (entre 800 px y 1200 px para bloques de columna), evitar archivos pesados de cámara sin comprimir y añadir atributo `alt` descriptivo en cada imagen desde el editor de WordPress.
 
-### 7. Páginas legales: privacidad y cookies (6 pts)
+### Qué corregí o rechacé, y por qué
+- Descarté instalar un plugin adicional de compresión automática de imágenes para no sobrecargar el hosting gratuito InfinityFree; en su lugar, optimicé las imágenes antes de subirlas y mantuve el caché estático configurado.
+- Redacté manualmente textos alternativos específicos para cada pintura (describiendo el motivo, técnica y formato) en lugar de usar descripciones genéricas como "imagen cuadro".
+```[cite: 1, 2, 5, 9]
 
-Decide qué datos recoge **tu** sitio (formulario de contacto, Akismet, Yoast, fuentes o videos de terceros, analítica si la usas) y publica lo que corresponde.
+#### `proyecto/prompts/03-politicas.md`
+```markdown
+# Prompts — Políticas de Privacidad y de Cookies
 
-| Qué se revisa | Puntos |
-|---|---|
-| **Política de privacidad:** qué datos recoge el formulario, para qué, quién los ve y cuánto tiempo | 2 |
-| **Política de cookies:** qué cookies usa el sitio, para qué y cómo rechazarlas o borrarlas | 2 |
-| Ambas están **enlazadas en el pie** del home y son fáciles de encontrar | 1 |
-| El contenido es verdadero para **tu** sitio, no un texto copiado de otro | 1 |
+## Prompt: Redacción de páginas legales reales para Lienzo Vivo
+> "Redacta el texto para las páginas Política de Privacidad y Política de Cookies en WordPress para mi sitio Lienzo Vivo (https://lienzovivo.infinityfree.me). El sitio usa Twenty Twenty-Five, un formulario de contacto con Forminator que pide nombre, correo electrónico, teléfono y mensaje, y plugins de seguridad y caché (Loginizer y W3 Total Cache), sin publicidad ni analítica de terceros. Debe ser claro, verdadero para mi sitio y fácil de enlazar en el pie de página."
 
-- Si usas analítica o contenido de terceros, el sitio debe avisar y pedir consentimiento antes de cargarlos. Si no los usas, lo declaras.
-- No se evalúa un texto legal perfecto, sino que sea verdadero para tu sitio.
-- Guía de apoyo: `indicaciones/04-entrega-final/cookies-politicas-y-cache.md`.
+### Qué respondió la IA
+Entregó dos textos separados listos para publicar como páginas en WordPress detallando los datos recogidos por Forminator, su finalidad exclusiva de cotización, el acceso restringido, el uso de cookies técnicas/seguridad y cómo borrarlas desde el navegador. También indicó cómo quitar las páginas del menú superior automático y moverlas al menú del pie de página (Footer).
 
-### 8. Prompts en `.md` (15 pts)
+### Qué corregí o rechacé, y por qué
+- Al publicar ambas páginas, WordPress las insertó automáticamente en la barra de navegación superior; edité el bloque Navigation de la cabecera para retirarlas de arriba y dejarlas únicamente en el menú del pie de página, eliminando además los enlaces de ejemplo que traía por defecto el tema Twenty Twenty-Five (FAQs, Tienda, Patrones, Temas) y los bloques vacíos sobrantes.
+```[cite: 3, 5, 6, 10, 11]
 
-Los prompts son la evidencia de **cómo dirigiste a la IA**. Vale igual si usaste un agente o un diseño propio; `DESIGN.md` no es obligatorio, pero sí tus archivos `.md`.
+---
 
-| Qué se revisa | Puntos |
-|---|---|
-| Hay archivos `.md` en `proyecto/prompts/` con el **contexto** que le diste a la IA: brief, prototipo, estructura del tema, qué no tocar | 5 |
-| Los prompts son **específicos y por pasos**, con restricciones y criterios de éxito (responsive, accesibilidad, sin plugins nuevos), no "hazme un home bonito" | 5 |
-| Se ve el **proceso**: qué pediste, qué respondió la IA, qué corregiste o rechazaste y cómo iteraste | 5 |
+### 4. Archivo: `proyecto/examen.md`
 
-Una forma simple de organizarlo:
+*(Guarda tus 4 capturas dentro de una carpeta `proyecto/img/` con los nombres indicados abajo para que se vean directamente en GitHub)*[cite: 5]:
 
-```
-proyecto/prompts/
-├── 00-contexto.md       (tu emprendimiento, prototipo, reglas del proyecto)
-├── 01-home.md           (prompts del home y qué cambió después)
-├── 02-imagenes.md
-└── 03-politicas.md
-```
+```markdown
+# Examen Final — Construyo el home de mi sitio (Lienzo Vivo)
 
-Y dentro de cada archivo, por cada prompt:
+* **Estudiante:** Johana Rojas (Sección 01-D)
+* **Emprendimiento:** Lienzo Vivo
+* **Camino elegido:** Camino 1 (Tema de WordPress: **Twenty Twenty-Five**)
+* **Sitio en producción:** https://lienzovivo.infinityfree.me
+* **Prototipo en Stitch:** https://stitch.google.com/projects/4272232486545442662
+* **Respaldo `.wpress` en Drive:** https://drive.google.com/file/d/1SDPU9tjMiheyV1PvIOmNkWGqKwqufzrW/view?usp=sharing
+* **Fecha de entrega:** 16 de diciembre de 2026
 
-```
-## Prompt
-(lo que le pediste, tal cual)
+---
 
-## Qué respondió
-(resumen corto)
+## 1. Comparación: Prototipo de Stitch vs. Home publicado
 
-## Qué corregí o rechacé, y por qué
-(al menos una cosa que no aceptaste tal cual)
-```
+* **Enlace directo al prototipo:** [Ver proyecto en Stitch](https://stitch.google.com/projects/4272232486545442662)
 
-Se evalúa el **criterio** con que los escribiste, no que sean muchos o largos. Cubre el trabajo real del proyecto: home, imágenes, políticas y, si es propio, tu tema.
+| Prototipo de Stitch (Parcial 02) | Home publicado en producción (`https://lienzovivo.infinityfree.me`) |
+| :---: | :---: |
+| ![Prototipo Stitch](img/prototipo-stitch.png) | ![Home publicado](img/home-produccion.png) |
 
-### 9. Reflexión sobre el proyecto (10 pts)
+---
 
-Escribe de **10 a 15 líneas**, en primera persona, con ejemplos concretos de tu proyecto. Va en `proyecto/examen.md`. Puedes partir de estas preguntas:
+## 2. Evidencia en Local y en Producción
 
-- ¿Qué fue lo que más me costó y cómo lo resolví?
-- ¿Qué fue lo que más me gustó construir?
-- ¿Cuándo me ayudó la IA y cuándo me estorbó?
-- ¿Qué parte entiendo bien y cuál me la hizo la IA sin que la entienda del todo?
-- ¿Qué haría distinto si empezara hoy?
-- ¿Me gustaría continuar con este sitio? ¿Qué haría en la etapa 2?
+### Sitio corriendo en entorno Local
+![Sitio en Local](img/sitio-local.png)
 
-| Qué se revisa | Puntos |
-|---|---|
-| Es honesta y específica: menciona situaciones reales de tu proyecto, no frases generales | 4 |
-| Reconoce dificultades y aprendizajes, incluyendo el trabajo con IA | 3 |
-| Mira hacia adelante: si seguirías con el sitio y qué harías después | 3 |
+### Sitio corriendo en Producción (`https://lienzovivo.infinityfree.me`)
+![Sitio en Producción](img/sitio-produccion.png)
 
-No se evalúa si te gustó o no el módulo, sino qué tan claro tienes lo que viviste.
+---
 
-### 10. Extra para el 7,0 (8 pts)
+## 3. Resultados de Lighthouse (Móvil — URL de producción)
 
-Para llegar al 7,0 agregas **una mejora importante** a tu sitio. Opciones:
+* **URL medida:** `https://lienzovivo.infinityfree.me`
+* **Dispositivo:** Móvil
+* **Fecha de medición:** *(completa aquí el día exacto en que tomes la captura, ej. 15/12/2026)*
 
-- **Galería de imágenes** de tus productos, con ampliación de cada imagen.
-- **Catálogo** con una ficha por producto. Puedes usar WooCommerce si quieres, o armarlo con tu tema.
-- **Otra decisión importante** para tu emprendimiento que tú propongas y la docente apruebe **antes de empezar**. Lo conversamos en la clase del **1 y 2 de diciembre**.
+![Resultado Lighthouse Móvil](img/lighthouse-movil.png)
 
-| Qué se revisa | Puntos |
-|---|---|
-| La mejora funciona, está visible en el sitio y se ve bien en celular | 3 |
-| Se entiende **por qué es importante** para tu emprendimiento, dicho en `decisiones.md` | 3 |
-| La mejora mantiene Lighthouse en verde y las imágenes optimizadas | 2 |
+* **Rendimiento:** *(completa el puntaje obtenido en móvil, ej. 95 / 100)*
+* **Accesibilidad:** *(completa el puntaje obtenido en móvil, ej. 100 / 100)*
+* **Prácticas recomendadas:** *(completa el puntaje obtenido en móvil, ej. 100 / 100)*
+* **SEO:** *(completa el puntaje obtenido en móvil, ej. 92 / 100)*
 
-El extra solo se suma si cumpliste lo básico del home. Si eliges catálogo con WooCommerce y camino 1, tu tema tiene que soportarlo desde el principio.
+*(Si alguna categoría quedó bajo 90 puntos, explica aquí en 2 líneas el motivo técnico, por ejemplo latencia puntual del hosting gratuito InfinityFree).*
 
-## Qué va en tu repo
+---
 
-```
-proyecto/
-├── decisiones.md       (con tu tema destacado al inicio)
-├── examen.md           (pantallazos y reflexión)
-├── prompts/            (tus .md con la conversación con la IA)
-├── lighthouse.md       (el de la entrega final, si lo mantienes)
-└── mi-tema/            (solo si hiciste tema propio)
-```
+## 4. Reflexión sobre el proyecto
 
-Tu `proyecto/examen.md` lleva:
+Construir y publicar el sitio de **Lienzo Vivo** me permitió llevar una idea real de emprendimiento familiar desde un prototipo visual en Stitch hasta una web funcional en producción. Lo que más me costó al principio fue adaptar el editor de bloques de **Twenty Twenty-Five**, especialmente al configurar el encabezado y el pie de página para quitar los enlaces de ejemplo del tema y dejar únicamente las secciones reales y las páginas legales de privacidad y cookies. Lo resolví probando los cambios paso a paso en el editor del sitio y revisando cómo se veía cada ajuste en celular y en una ventana de incógnito. Lo que más me gustó construir fue la página de inicio y la presentación de las pinturas hechas a mano, logrando que en pocos segundos se entienda qué ofrecemos y cómo cotizar un cuadro personalizado. La inteligencia artificial me ayudó mucho a estructurar la documentación en Markdown, redactar las políticas ajustadas a mis plugins reales y detectar mejoras de usabilidad en el *hero*; sin embargo, tuve que corregir y filtrar varias sugerencias para no instalar plugins innecesarios ni usar textos genéricos que no representaban nuestro trabajo. Hoy entiendo bien la gestión de páginas, menús, bloques, respaldos con All-in-One WP Migration y optimización básica para Lighthouse, mientras que aspectos más técnicos internos del servidor o del código del tema aún los manejo con apoyo guiado. Si empezara hoy, optimizaría todas las fotografías a WebP desde el inicio antes de subirlas a WordPress. Me gustaría seguir desarrollando este sitio en una etapa 2 incorporando un catálogo más amplio de obras y cotizaciones automatizadas.
+```[cite: 1, 2, 3, 4, 5, 6, 9, 10, 11]
 
-- [ ] Tu **camino** (1 o 2).
-- [ ] **Pantallazo de tu prototipo de Stitch al lado de tu home publicado.**
-- [ ] **Pantallazo de tu sitio en Local** y **en producción**.
-- [ ] **Pantallazo de Lighthouse** con las cuatro categorías (móvil, URL de producción, con fecha).
-- [ ] Si una categoría de Lighthouse no llegó a verde, **por qué**.
-- [ ] Camino 2: tus **tipografías y colores** y por qué los elegiste (3 a 5 líneas).
-- [ ] Tu **reflexión** (10 a 15 líneas).
+---
 
-## Reglas
-
-- **Puedes y se espera que uses IA.** Lo que se evalúa es cómo la diriges, la revisas y la corriges. Debes poder explicar lo que entregas.
-- Los commits tienen que ser del **período del examen**, repartidos y con mensajes claros. Un solo commit al final no sirve.
-- Tu repo no puede tener archivos sensibles: contraseñas, claves ni `wp-config.php`.
-- Cambiar de idea no se penaliza si lo documentas.
-
-## Cómo se revisa tu examen
-
-La docente dedica unos 6 minutos a cada estudiante:
-
-1. Abre tu URL. Si no abre, el examen no se logra.
-2. Abre `decisiones.md` y comprueba que el tema destacado es el que está activo en tu sitio.
-3. Compara tu home con tu prototipo y hace la prueba de los 5 segundos.
-4. Mira tu home en celular: colores y tipografía, o que el tema funcione.
-5. Ejecuta Lighthouse en móvil sobre tu URL y lo compara con tu pantallazo.
-6. Revisa el pie, tus políticas, y abre tu repo: prompts, `examen.md`, README y commits.
-7. Si hiciste el extra, lo revisa.
-
-## Antes de entregar, revisa
-
-- [ ] Mi sitio abre en producción y mi repo es público.
-- [ ] El tema está destacado en `decisiones.md` y es el que está activo.
-- [ ] Mi home tiene las secciones de mi prototipo y se entiende en 5 segundos.
-- [ ] Se lee bien en el celular: contraste, tamaño y tipografías.
-- [ ] Lighthouse, en móvil sobre la URL de producción, en verde (o explicado).
-- [ ] Mis imágenes están optimizadas y tienen texto alternativo.
-- [ ] Tengo mi copia de seguridad y los pantallazos de Local y producción.
-- [ ] Mis políticas de privacidad y cookies están publicadas y enlazadas en el pie.
-- [ ] `proyecto/prompts/` tiene mi contexto y mis prompts, con lo que corregí.
-- [ ] `proyecto/examen.md` tiene mis pantallazos y mi reflexión.
-- [ ] Mis commits tienen fechas del período del examen y mensajes claros.
-- [ ] Si voy por el 7,0: mi extra está listo y explicado en `decisiones.md`.
+### Últimos 3 pasos antes de enviar el enlace en AVA
+1. **Verifica permisos de tu archivo en Drive** (`[https://drive.google.com/file/d/1SDPU9tjMiheyV1PvIOmNkWGqKwqufzrW/view?usp=sharing](https://drive.google.com/file/d/1SDPU9tjMiheyV1PvIOmNkWGqKwqufzrW/view?usp=sharing)`) para que cualquier persona con el enlace pueda verlo.
+2. **Saca las 4 capturas** (`prototipo-stitch.png`, `home-produccion.png`, `sitio-local.png` y `lighthouse-movil.png` en modo móvil sobre `[https://lienzovivo.infinityfree.me](https://lienzovivo.infinityfree.me)`) y guárdalas en `proyecto/img/`[cite: 5].
+3. **Sube los archivos en varios commits con mensajes claros** (no uno solo al final) y comprueba que el repositorio esté **público** y sin archivos sensibles (`wp-config.php` o contraseñas)[cite: 5].
