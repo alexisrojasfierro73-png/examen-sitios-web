@@ -1,3 +1,4 @@
+==================== ARCHIVO 1: README.md ====================
 # Lienzo Vivo · Sitio WordPress
 
 * **Sitio en producción:** https://lienzovivo.infinityfree.me
@@ -48,13 +49,9 @@ Para respaldar el sitio completo y moverlo entre entorno local y producción (`h
 ## Uso de IA
 
 Utilicé **Gemini** como apoyo para estructurar la documentación técnica en Markdown, redactar textos y políticas ajustadas a las funciones reales del sitio, y guiar ajustes de configuración y bloques en WordPress, revisando, corrigiendo y adaptando manualmente cada propuesta según el comportamiento real del sitio.
-```[cite: 1, 2, 3, 4, 5, 6]
 
----
 
-### 2. Archivo: `proyecto/decisiones.md`
-
-```markdown
+==================== ARCHIVO 2: proyecto/decisiones.md ====================
 # Decisiones - Lienzo Vivo
 
 ## ⭐ Mi tema (destacado)
@@ -73,8 +70,6 @@ Utilicé **Gemini** como apoyo para estructurar la documentación técnica en Ma
 * **Decisión:** Incorporación de una galería visual de pinturas en óleo y acrílico con vista ampliada al hacer clic y textos alternativos descriptivos.
 * **Por qué es importante para el emprendimiento:** Al tratarse de un emprendimiento de arte hecho a mano y cuadros por encargo personalizado, los clientes necesitan apreciar el estilo, los trazos y el acabado real de las obras antes de solicitar una cotización. La galería funciona como portafolio visual en escritorio y celular sin afectar la velocidad de carga.
 
----
-
 ## 1. Plugins 
 
 | Plugin | Funcionalidad que resuelve | Tipo (Gratis / De pago) y qué incluye la versión gratis | Versión de WordPress compatible ("Probado hasta") | ¿Funciona con tema propio (custom)? | Enlace a la ficha en WordPress.org |
@@ -85,8 +80,6 @@ Utilicé **Gemini** como apoyo para estructurar la documentación técnica en Ma
 | **Loginizer** | Protección contra ataques de fuerza bruta limitando los intentos fallidos de inicio de sesión por IP. | **Gratis:** Bloqueo automático de IP tras rebasar los intentos permitidos y gestión de listas blancas/negras. | 6.4 o superior | Sí | [Loginizer en WordPress.org](https://wordpress.org/plugins/loginizer/) |
 | **W3 Total Cache** | Optimización del rendimiento web, almacenamiento en caché de páginas y reducción de tiempos de carga. | **Gratis:** Caché de página, de objetos, de navegador y optimización básica de rendimiento web. | 6.4 o superior | Sí | [W3 Total Cache en WordPress.org](https://wordpress.org/plugins/w3-total-cache/) |
 
----
-
 ## 2. Páginas del sitio
 
 1. **Inicio** *(Obligatoria)*: Presenta la propuesta de valor principal de "Lienzo Vivo" ("Arte hecho a mano que da vida a tus recuerdos"), muestra destacados de cuadros, servicios y un llamado a la acción directo para cotizar.
@@ -95,43 +88,33 @@ Utilicé **Gemini** como apoyo para estructurar la documentación técnica en Ma
 4. **Blog**: Espacio para compartir el proceso creativo, reflexiones sobre el arte y el trasfondo de las pinturas de la artista.
 5. **Política de Privacidad y Política de Cookies** *(Obligatorias)*: Páginas legales publicadas y enlazadas en el pie de página del sitio.
 
----
-
-## 3. Planificación y gestión de riesgos
-
-### Plan B (Gestión de Riesgos)
+## 3. Plan B (Gestión de Riesgos)
 
 | Riesgo identificado | Qué haremos en cada caso (Acción) | Cuándo se activa |
 | :--- | :--- | :--- |
 | **1. Fallo o lentitud en el hosting gratuito (InfinityFree)** | Realizar respaldos completos periódicos con All-in-One WP Migration and Backup y restaurar el paquete `.wpress` en un hosting alternativo o entorno local. | Si el sitio presenta errores de servidor (500/503) o tiempo de inactividad superior a 12 horas. |
 | **2. Conflicto o error de compatibilidad entre plugins** | Desactivar el plugin conflictivo desde el panel de WordPress (o renombrar su carpeta por FTP) y mantener activos únicamente los plugins esenciales. | Si al instalar o actualizar un plugin la página queda en blanco o se pierden los estilos visuales. |
 | **3. Fallo en el envío de correos del formulario de contacto** | Configurar autenticación SMTP o mostrar de forma destacada el correo electrónico directo y redes sociales de Lienzo Vivo en la página Contactame. | Si los mensajes enviados desde Forminator no llegan a la bandeja de entrada. |
-```[cite: 1, 3, 4, 5, 6, 11]
 
----
 
-### 3. Carpeta `proyecto/prompts/` (4 archivos)
-
-#### `proyecto/prompts/00-contexto.md`
-```markdown
+==================== ARCHIVO 3: proyecto/prompts/00-contexto.md ====================
 # Contexto del proyecto — Lienzo Vivo
 
 ## Emprendimiento
 Lienzo Vivo es un emprendimiento familiar dedicado a la pintura artística hecha a mano en óleo y acrílico (retratos, paisajes, mascotas y cuadros por encargo personalizado).
 
 ## Entorno y reglas del examen
-- **URL en producción:** https://lienzovivo.infinityfree.me
-- **Prototipo de referencia en Stitch:** https://stitch.google.com/projects/4272232486545442662
-- **Camino:** Camino 1 (tema oficial de WordPress: Twenty Twenty-Five).
-- **Plugins activos:** Yoast SEO, Forminator, All-in-One WP Migration and Backup, Loginizer y W3 Total Cache.
-- **Restricciones entregadas a la IA:**
-  - No instalar constructores visuales (como Elementor) ni plugins o temas de pago.
-  - No usar "Lorem ipsum" ni inventar testimonios, precios o funciones que el sitio no tiene.
-  - Priorizar lectura clara en celular, buen contraste, imágenes optimizadas y tiempos de carga rápidos para mantener Lighthouse en verde.
-```[cite: 3, 4, 5]
+* **URL en producción:** https://lienzovivo.infinityfree.me
+* **Prototipo de referencia en Stitch:** https://stitch.google.com/projects/4272232486545442662
+* **Camino:** Camino 1 (tema oficial de WordPress: Twenty Twenty-Five).
+* **Plugins activos:** Yoast SEO, Forminator, All-in-One WP Migration and Backup, Loginizer y W3 Total Cache.
+* **Restricciones entregadas a la IA:**
+  * No instalar constructores visuales (como Elementor) ni plugins o temas de pago.
+  * No usar "Lorem ipsum" ni inventar testimonios, precios o funciones que el sitio no tiene.
+  * Priorizar lectura clara en celular, buen contraste, imágenes optimizadas y tiempos de carga rápidos para mantener Lighthouse en verde.
 
-#### `proyecto/prompts/01-home.md`
-```markdown
+
+==================== ARCHIVO 4: proyecto/prompts/01-home.md ====================
 # Prompts — Construcción y ajustes del Home
 
 ## Prompt 1: Estructura del Home según prototipo de Stitch
@@ -141,12 +124,11 @@ Lienzo Vivo es un emprendimiento familiar dedicado a la pintura artística hecha
 Propuso dividir la portada en bloques nativos de Twenty Twenty-Five (Columnas, Grupo, Imagen, Encabezados, Párrafos y Botones), evitando plugins externos y recomendando ocultar el título automático de la página "Inicio" para que el Hero quede en la parte superior.
 
 ### Qué corregí o rechacé, y por qué
-- En la primera versión del Hero dejé el botón "Cotizar ahora" solo al final de la página y aparecía el título "Inicio" arriba; luego corregí eso agregando el llamado a la acción directamente en el Hero para cumplir la prueba de los 5 segundos y la vista móvil sin scroll.
-- Ajusté los textos generados para que reflejaran exactamente la historia familiar de Lienzo Vivo (mi madre como pintora y los encargos personalizados), eliminando frases genéricas.
-```[cite: 5, 8, 9]
+* En la primera versión del Hero dejé el botón "Cotizar ahora" solo al final de la página y aparecía el título "Inicio" arriba; luego corregí eso agregando el llamado a la acción directamente en el Hero para cumplir la prueba de los 5 segundos y la vista móvil sin scroll.
+* Ajusté los textos generados para que reflejaran exactamente la historia familiar de Lienzo Vivo (mi madre como pintora y los encargos personalizados), eliminando frases genéricas.
 
-#### `proyecto/prompts/02-imagenes.md`
-```markdown
+
+==================== ARCHIVO 5: proyecto/prompts/02-imagenes.md ====================
 # Prompts — Optimización de imágenes y accesibilidad
 
 ## Prompt: Optimización y textos alternativos
@@ -156,12 +138,11 @@ Propuso dividir la portada en bloques nativos de Twenty Twenty-Five (Columnas, G
 Recomendó exportar las fotografías de los cuadros en formato WebP (o JPEG comprimido liviano), con un ancho máximo acorde a su contenedor web (entre 800 px y 1200 px para bloques de columna), evitar archivos pesados de cámara sin comprimir y añadir atributo `alt` descriptivo en cada imagen desde el editor de WordPress.
 
 ### Qué corregí o rechacé, y por qué
-- Descarté instalar un plugin adicional de compresión automática de imágenes para no sobrecargar el hosting gratuito InfinityFree; en su lugar, optimicé las imágenes antes de subirlas y mantuve el caché estático configurado.
-- Redacté manualmente textos alternativos específicos para cada pintura (describiendo el motivo, técnica y formato) en lugar de usar descripciones genéricas como "imagen cuadro".
-```[cite: 1, 2, 5, 9]
+* Descarté instalar un plugin adicional de compresión automática de imágenes para no sobrecargar el hosting gratuito InfinityFree; en su lugar, optimicé las imágenes antes de subirlas y mantuve el caché estático configurado.
+* Redacté manualmente textos alternativos específicos para cada pintura (describiendo el motivo, técnica y formato) en lugar de usar descripciones genéricas como "imagen cuadro".
 
-#### `proyecto/prompts/03-politicas.md`
-```markdown
+
+==================== ARCHIVO 6: proyecto/prompts/03-politicas.md ====================
 # Prompts — Políticas de Privacidad y de Cookies
 
 ## Prompt: Redacción de páginas legales reales para Lienzo Vivo
@@ -171,16 +152,10 @@ Recomendó exportar las fotografías de los cuadros en formato WebP (o JPEG comp
 Entregó dos textos separados listos para publicar como páginas en WordPress detallando los datos recogidos por Forminator, su finalidad exclusiva de cotización, el acceso restringido, el uso de cookies técnicas/seguridad y cómo borrarlas desde el navegador. También indicó cómo quitar las páginas del menú superior automático y moverlas al menú del pie de página (Footer).
 
 ### Qué corregí o rechacé, y por qué
-- Al publicar ambas páginas, WordPress las insertó automáticamente en la barra de navegación superior; edité el bloque Navigation de la cabecera para retirarlas de arriba y dejarlas únicamente en el menú del pie de página, eliminando además los enlaces de ejemplo que traía por defecto el tema Twenty Twenty-Five (FAQs, Tienda, Patrones, Temas) y los bloques vacíos sobrantes.
-```[cite: 3, 5, 6, 10, 11]
+* Al publicar ambas páginas, WordPress las insertó automáticamente en la barra de navegación superior; edité el bloque Navigation de la cabecera para retirarlas de arriba y dejarlas únicamente en el menú del pie de página, eliminando además los enlaces de ejemplo que traía por defecto el tema Twenty Twenty-Five (FAQs, Tienda, Patrones, Temas) y los bloques vacíos sobrantes.
 
----
 
-### 4. Archivo: `proyecto/examen.md`
-
-*(Guarda tus 4 capturas dentro de una carpeta `proyecto/img/` con los nombres indicados abajo para que se vean directamente en GitHub)*[cite: 5]:
-
-```markdown
+==================== ARCHIVO 7: proyecto/examen.md ====================
 # Examen Final — Construyo el home de mi sitio (Lienzo Vivo)
 
 * **Estudiante:** Johana Rojas (Sección 01-D)
@@ -191,8 +166,6 @@ Entregó dos textos separados listos para publicar como páginas en WordPress de
 * **Respaldo `.wpress` en Drive:** https://drive.google.com/file/d/1SDPU9tjMiheyV1PvIOmNkWGqKwqufzrW/view?usp=sharing
 * **Fecha de entrega:** 16 de diciembre de 2026
 
----
-
 ## 1. Comparación: Prototipo de Stitch vs. Home publicado
 
 * **Enlace directo al prototipo:** [Ver proyecto en Stitch](https://stitch.google.com/projects/4272232486545442662)
@@ -200,8 +173,6 @@ Entregó dos textos separados listos para publicar como páginas en WordPress de
 | Prototipo de Stitch (Parcial 02) | Home publicado en producción (`https://lienzovivo.infinityfree.me`) |
 | :---: | :---: |
 | ![Prototipo Stitch](img/prototipo-stitch.png) | ![Home publicado](img/home-produccion.png) |
-
----
 
 ## 2. Evidencia en Local y en Producción
 
@@ -211,8 +182,6 @@ Entregó dos textos separados listos para publicar como páginas en WordPress de
 ### Sitio corriendo en Producción (`https://lienzovivo.infinityfree.me`)
 ![Sitio en Producción](img/sitio-produccion.png)
 
----
-
 ## 3. Resultados de Lighthouse (Móvil — URL de producción)
 
 * **URL medida:** `https://lienzovivo.infinityfree.me`
@@ -221,23 +190,14 @@ Entregó dos textos separados listos para publicar como páginas en WordPress de
 
 ![Resultado Lighthouse Móvil](img/lighthouse-movil.png)
 
-* **Rendimiento:** *(completa el puntaje obtenido en móvil, ej. 95 / 100)*
-* **Accesibilidad:** *(completa el puntaje obtenido en móvil, ej. 100 / 100)*
-* **Prácticas recomendadas:** *(completa el puntaje obtenido en móvil, ej. 100 / 100)*
-* **SEO:** *(completa el puntaje obtenido en móvil, ej. 92 / 100)*
-
-*(Si alguna categoría quedó bajo 90 puntos, explica aquí en 2 líneas el motivo técnico, por ejemplo latencia puntual del hosting gratuito InfinityFree).*
-
----
+* **Rendimiento:** *(completa el puntaje obtenido en móvil)*
+* **Accesibilidad:** *(completa el puntaje obtenido en móvil)*
+* **Prácticas recomendadas:** *(completa el puntaje obtenido en móvil)*
+* **SEO:** *(completa el puntaje obtenido en móvil)*
 
 ## 4. Reflexión sobre el proyecto
 
 Construir y publicar el sitio de **Lienzo Vivo** me permitió llevar una idea real de emprendimiento familiar desde un prototipo visual en Stitch hasta una web funcional en producción. Lo que más me costó al principio fue adaptar el editor de bloques de **Twenty Twenty-Five**, especialmente al configurar el encabezado y el pie de página para quitar los enlaces de ejemplo del tema y dejar únicamente las secciones reales y las páginas legales de privacidad y cookies. Lo resolví probando los cambios paso a paso en el editor del sitio y revisando cómo se veía cada ajuste en celular y en una ventana de incógnito. Lo que más me gustó construir fue la página de inicio y la presentación de las pinturas hechas a mano, logrando que en pocos segundos se entienda qué ofrecemos y cómo cotizar un cuadro personalizado. La inteligencia artificial me ayudó mucho a estructurar la documentación en Markdown, redactar las políticas ajustadas a mis plugins reales y detectar mejoras de usabilidad en el *hero*; sin embargo, tuve que corregir y filtrar varias sugerencias para no instalar plugins innecesarios ni usar textos genéricos que no representaban nuestro trabajo. Hoy entiendo bien la gestión de páginas, menús, bloques, respaldos con All-in-One WP Migration y optimización básica para Lighthouse, mientras que aspectos más técnicos internos del servidor o del código del tema aún los manejo con apoyo guiado. Si empezara hoy, optimizaría todas las fotografías a WebP desde el inicio antes de subirlas a WordPress. Me gustaría seguir desarrollando este sitio en una etapa 2 incorporando un catálogo más amplio de obras y cotizaciones automatizadas.
-```[cite: 1, 2, 3, 4, 5, 6, 9, 10, 11]
 
----
 
-### Últimos 3 pasos antes de enviar el enlace en AVA
-1. **Verifica permisos de tu archivo en Drive** (`[https://drive.google.com/file/d/1SDPU9tjMiheyV1PvIOmNkWGqKwqufzrW/view?usp=sharing](https://drive.google.com/file/d/1SDPU9tjMiheyV1PvIOmNkWGqKwqufzrW/view?usp=sharing)`) para que cualquier persona con el enlace pueda verlo.
-2. **Saca las 4 capturas** (`prototipo-stitch.png`, `home-produccion.png`, `sitio-local.png` y `lighthouse-movil.png` en modo móvil sobre `[https://lienzovivo.infinityfree.me](https://lienzovivo.infinityfree.me)`) y guárdalas en `proyecto/img/`[cite: 5].
-3. **Sube los archivos en varios commits con mensajes claros** (no uno solo al final) y comprueba que el repositorio esté **público** y sin archivos sensibles (`wp-config.php` o contraseñas)[cite: 5].
+
