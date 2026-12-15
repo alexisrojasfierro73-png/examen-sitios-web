@@ -12,7 +12,8 @@
 * *SEO:* 85 / 100
 
 ## Captura del resultado
-Proyecto/img/lighthouse-movil.jpg.png
+[Proyecto/img/lighthouse-movil.jpg.png](https://github.com/alexisrojasfierro73-png/examen-sitios-web/blob/main/Proyecto/img/lighthouse-movil.jpg.png?raw=true)
+
 
 
 ## Análisis y mejoras aplicadas (Antes y Después)
