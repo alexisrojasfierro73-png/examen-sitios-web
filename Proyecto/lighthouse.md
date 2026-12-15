@@ -13,8 +13,7 @@
 
 ## Captura del resultado
 [Proyecto/img/lighthouse-movil.jpg.png](https://github.com/alexisrojasfierro73-png/examen-sitios-web/blob/main/Proyecto/img/lighthouse-movil.jpg.png?raw=true)
-
-
+https://github.com/alexisrojasfierro73-png/examen-sitios-web/blob/main/Proyecto/img/lighthouse-movil.jpg%20(2).png?raw=true
 
 ## Análisis y mejoras aplicadas (Antes y Después)
 * *Optimización de imágenes y caché (Rendimiento 96 / Accesibilidad 100):* Inicialmente las fotografías pesaban más y faltaban descripciones alt, afectando el tiempo de carga en móvil. Al convertir todas las imágenes a formato *WebP* liviano, agregar textos alternativos descriptivos en la biblioteca de medios y activar *W3 Total Cache, se alcanzó **96* en Rendimiento y *100* en Accesibilidad y Buenas prácticas.
