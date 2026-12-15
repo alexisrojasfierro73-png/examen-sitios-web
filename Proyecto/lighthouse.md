@@ -3,6 +3,7 @@
 * *URL medida (Producción):* https://lienzovivo.infinityfree.me
 * *Dispositivo:* Móvil (Celulares — PageSpeed Insights / Lighthouse)
 * *Fecha de medición:* 15 de diciembre de 2026, 1:40 p.m.
+* https://pagespeed.web.dev/analysis/https-lienzovivo-infinityfree-me/6cswxx0grnol1gjy1k0ktq?form_factor=desktop
 
 ## Puntajes obtenidos (Móvil — Producción)
 * *Rendimiento:* 96 / 100
